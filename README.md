@@ -1,4 +1,4 @@
-# DocuMind
+**# DocuMind**
 A simple and smart PDF tool to summarize documents, extract key points, organize notes, and highlight important dates.
 
 **📄 DocuMind – Smart PDF Summarizer**
@@ -33,12 +33,6 @@ DocuMind makes document reading easier by organizing extracted PDF content into 
 5. Important Information: Key points, notes and dates are identified.
 6. Display Results: Information is displayed in an organized format.
 
-## 🖥️ Project Screenshots
- ![DocuMind Homepage](./images/Campusmind_Homepage.png)
-
-![PDF Upload](./images/upload_pdf.png)
-
-![Summary Generation](./images/summary_generation.png)
 
 **🛠️ Technologies Used**
 
